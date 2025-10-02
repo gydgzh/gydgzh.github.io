@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- language -->
+ <head>
+    <meta charset ="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <!-- It ensures the website is responsive 
+     and looks good on different screen sizes 
+     without shrinking or zooming out automatically.e -->
+     <title>Yidan Homepage</title>
+     <link rel = "stylesheet" href = "assets/css/style.css" />
+    
+
+     <!-- canvas-confetti (Github)-->
+     <script defer src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+     <!-- <script defer src="assets/js/main.js"></script> -->
+
+
+     <!-- Rolling pictures (Github)--> 
+     <!-- Swiper CSS & JS (3D coverflow) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <!-- A button  --> 
+                <h1 class="site-title">
+                    <button class="confetti-btn" aria-label="Celebrate Yidan">Yidan</button>
+                </h1>
+                <p class="tagline">Coding 💻 & Drawing 🎨</p>
+            </div>
+        </div>
+        <div class="container">
+                <nav class="site-nav">
+                    <a href="index.html" data-page="home">HOME</a>
+                    <a href="about.html" data-page="about">ABOUT</a>
+                    <a href="projects.html" data-page="projects">PROJECT</a>
+                    <a href="group-work.html" data-page="group-work">GROUP WORK</a>
+                </nav>
+        </div>
+
+    </header>
+
+
+
+    <main class ="container">
+     <!-- Main（Rolling） -->
+
+        <!-- introduce -->
+
+        <!-- section for content gruoping -->
+         <section class = "intro measure readable">
+                <!-- !!!!!!HERE PHOTO ADDESS!!!!!!!!!!!!!!!!!!! -->
+                <img src="assets/img/ .jpg" 
+                    alt="Yidan" 
+                    class = "portrait-float profile" /> 
+                    <!-- AROUND: portrait-float -->
+                <!-- EMPTY LINE x5 -->
+                <p class="note-blue">
+                Tip1: If you move your mouse gently over my name at the top, you might notice a small confetti surprise. 🎉
+                </p>
+
+                <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi at pulvinar nunc, pretium
+        vulputate magna. Sed mollis maximus egestas. Ut at sem quis nibh aliquet consectetur quis
+        molestie augue. Maecenas erat nunc, fermentum ultricies dignissim ut, hendrerit eget magna.
+        Nullam rutrum feugiat libero, id placerat ipsum laoreet vitae. Nunc vitae sollicitudin eros,
+        ac blandit dolor.(nothing)
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi at pulvinar nunc, pretium
+        vulputate magna. Sed mollis maximus egestas. Ut at sem quis nibh aliquet consectetur quis
+        molestie augue. Maecenas erat nunc, fermentum ultricies dignissim ut, hendrerit eget magna.
+        Nullam rutrum feugiat libero, id placerat ipsum laoreet vitae. Nunc vitae sollicitudin eros,
+        ac blandit dolor.(nothing)
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi at pulvinar nunc, pretium
+        vulputate magna. Sed mollis maximus egestas. Ut at sem quis nibh aliquet consectetur quis
+        molestie augue. Maecenas erat nunc, fermentum ultricies dignissim ut, hendrerit eget magna.
+        Nullam rutrum feugiat libero, id placerat ipsum laoreet vitae. Nunc vitae sollicitudin eros,
+        ac blandit dolor.(nothing)
+                </p>
+
+                <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi at pulvinar nunc, pretium
+        vulputate magna. Sed mollis maximus egestas. Ut at sem quis nibh aliquet consectetur quis
+        molestie augue. Maecenas erat nunc, fermentum ultricies dignissim ut, hendrerit eget magna.
+        Nullam rutrum feugiat libero, id placerat ipsum laoreet vitae. Nunc vitae sollicitudin eros,
+        ac blandit dolor.(nothing)
+                </p>
+         </section>
+
+
+         <!-- ==== Borderless 3D coverflow gallery ======-->
+       <section class="gallery-h measure">
+            <h2 class="gallery-title">My Hobbies</h2>
+
+            <div class="swiper galleryh" id="sketches-h">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="assets/img/story_1.jpg" alt="Line drawing 1" loading="lazy"></div>
+                    <div class="swiper-slide"><img src="assets/img/story_2.jpg" alt="Line drawing 2" loading="lazy"></div>
+                    <div class="swiper-slide"><img src="assets/img/story_3.jpg" alt="Line drawing 3" loading="lazy"></div>
+                    <div class="swiper-slide"><img src="assets/img/story_4.jpg" alt="Line drawing 4" loading="lazy"></div>
+            </div>
+
+    <!-- REMOVED: <div class="swiper-pagination"></div> -->
+  </div>
+</section>
+<!-- ==== Borderless 3D coverflow gallery ======-->
+</main>
+
+
+
+    <!-- FOOTER !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+    <footer class ="site-footer">
+        <div class="container footer-grid">
+            <div class = "footer-col">
+                <p><strong>Contact:</strong><a href="gydwei220@gmail.com">gydwei220@gmail.com</a></p>
+                <p><strong>Blog:</strong> <a href="https://www.casa.ucl.ac.uk" target="_blank" rel="noopener">www.casa.ucl.ac.uk(not have one)</a></p> <!-- Blog link -->
+                <p><strong>Twitter:</strong> <a href="https://x.com/gao885926?s=21" target="_blank" rel="noopener">@gao885926</a></p> <!-- Twitter link -->
+            </div>
+            <div class="footer-col footer-col-right">
+                <p><strong>Current Location:</strong> UCL</p>
+                <p><strong>Facebook:</strong> <a href="#" target="_blank" rel="noopener">Link</a></p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

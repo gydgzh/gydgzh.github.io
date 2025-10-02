@@ -1,0 +1,151 @@
+:root{
+  --accent:#2b6cf6;
+  --text:#222;
+  --muted:#928e8e;
+  --bg:#fff;
+  --line:#cfcfcf;
+  --maxw:1280px;
+  --container-x:20px;
+
+   
+  --header-h:100px;   
+  --footer-h:80px;    
+
+  --footer-bg:#f2e9da;
+}
+.note-blue {
+  color: #1041ab;  
+}
+
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.6;
+  padding-top:var(--header-h);
+  padding-bottom:calc(var(--footer-h) + 18px);
+}
+
+/* Container */
+.container{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 var(--container-x); }
+
+/* Measure */
+.measure{ max-width:clamp(60ch, 84ch, 1200px); width:100%; margin:0 auto; }
+
+/* Header */
+.site-header{
+  position:fixed; top:0; left:0; right:0;
+  background:var(--bg);
+  z-index:1000;
+}
+ 
+.header-inner{ display:flex; justify-content:flex-start; align-items:flex-start; gap:18px; padding-top:10px; padding-bottom:6px; }
+
+ 
+.header-rule{ display:none; }
+
+.brand .site-title{ font-size:clamp(26px,4.5vw,44px); margin:0; font-weight:700; }
+.brand .tagline{ margin:0; color:var(--muted); font-size:clamp(13px,2vw,18px); }
+
+/* Nav */
+.site-nav{ display:flex; justify-content:space-between; width:100%; margin-top:6px; }
+.site-nav a{
+  flex:1; text-align:center; text-decoration:none; color:var(--accent);
+  font-size:clamp(15px,2vw,20px); text-transform:uppercase; letter-spacing:.5px;
+  padding:8px 0; position:relative;
+}
+.site-nav a::after{ content:""; position:absolute; left:0; bottom:0; width:0%; height:2px; background:var(--accent); transition:width .3s ease; }
+.site-nav a:hover::after{ width:100%; }
+.site-nav a.active::after{ width:100%; }
+
+/* Main */
+.readable{ width:100%; margin:0 auto; }
+.profile{ display:block; }
+.portrait-float{
+  float:right;
+  width:clamp(160px,22vw,280px);  
+  margin:0 0 14px 20px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  box-shadow:0 4px 12px rgba(0,0,0,.05);
+  shape-outside: inset(0 round 10px);
+  shape-margin:6px;
+}
+.intro p:first-of-type,
+.section p:first-of-type { margin-top:5em; }
+
+/* Section */
+.section{ padding:20px 0 6px; }
+.section h2{ margin:0 0 8px; font-size:20px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+
+/* Footer */
+.site-footer{
+  position:fixed; left:0; right:0; bottom:0;
+  min-height:var(--footer-h);
+  padding:8px 0;  
+  background:var(--footer-bg);
+  border-top:2px solid var(--line);  
+  display:flex; align-items:center;
+  z-index:999;
+}
+.footer-grid{ display:grid; gap:6px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.footer-col{ min-width:0; }
+.footer-col p{ margin:2px 0; font-size:14px; }  
+.footer-col a{ color:var(--text); text-decoration:none; border-bottom:1px dotted var(--line); }
+.footer-col a:hover{ color:var(--accent); border-bottom-color:var(--accent); }
+.footer-col-right{ text-align:right; }
+
+@media (max-width: 880px){
+  .footer-grid{ grid-template-columns:1fr; }
+  .footer-col-right{ text-align:left; }
+}
+
+/* transparent button */
+.confetti-btn{
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;            
+  color: inherit;           
+  line-height: inherit;
+  cursor: pointer;
+}
+.confetti-btn:focus-visible{
+  outline: 2px dashed var(--accent);
+  outline-offset: 2px;      
+}
+.confetti-btn:hover { transform: scale(1.02); }
+/* over it /do not have to click */
+
+
+
+/* ========== ROLLING PICTURE ========== */
+
+.galleryh{
+   
+  padding: 4px 0 6px;  
+  overflow: visible;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, black 28px, black calc(100% - 28px), transparent 100%);
+          mask-image: linear-gradient(to right, transparent 0, black 28px, black calc(100% - 28px), transparent 100%);
+}
+
+ 
+.galleryh .swiper-slide{
+  width: clamp(160px, 20vw, 260px);
+  aspect-ratio: 3 / 4;
+  border-radius: 16px;
+  overflow: hidden;
+  background: transparent;
+  
+}
+
+ 
+.galleryh .swiper-pagination,
+.galleryh .swiper-pagination-progressbar,
+.galleryh .swiper-pagination-progressbar-fill{
+  display: none !important;  
+}
+/* ========== ROLLING PICTURE ========== */
